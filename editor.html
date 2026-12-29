@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trim a skate clip in your browser and download the result.">
+  <title>Video editor — Skate Spot</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="editor.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Skate Spot home"><span class="brand-mark">S</span>SKATE<span>SPOT</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="activities.html">Activities</a><a href="editor.html" aria-current="page">Video editor</a><a href="visit.html">Our story</a>
+    </nav>
+    <a class="header-cta" href="activities.html">Get rolling <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="page-hero editor-hero">
+      <p class="eyebrow">04 / Make your moment</p>
+      <h1>Cut to<br><span class="accent-text">the good part.</span></h1>
+      <p class="hero-intro">Choose a video, set the start and end, and export your clip. Your video stays in your browser.</p>
+    </section>
+
+    <section class="editor-section">
+      <div class="editor-upload">
+        <div>
+          <p class="eyebrow">Your footage</p>
+          <h2>Bring a clip.</h2>
+        </div>
+        <input id="video-file" class="visually-hidden" type="file" accept="video/*">
+        <label class="button button-lime" for="video-file">Choose a video <span aria-hidden="true">↑</span></label>
+        <span id="file-name" class="file-name">No video selected</span>
+      </div>
+
+      <div class="editor-layout">
+        <div class="editor-preview">
+          <div id="preview-placeholder" class="preview-placeholder">
+            <span aria-hidden="true">✳</span>
+            <p>Your preview will show up here.</p>
+            <small>Choose a video file to get started.</small>
+          </div>
+          <video id="video-preview" controls playsinline preload="metadata" hidden></video>
+        </div>
+
+        <section class="editor-tools" aria-labelledby="trim-heading">
+          <p class="eyebrow">Make the cut</p>
+          <h2 id="trim-heading">Trim your clip.</h2>
+          <p class="tool-help">Choose the part you want to keep. Times are in seconds.</p>
+
+          <div class="time-field">
+            <label for="start-time">Start at</label>
+            <div class="field-with-button">
+              <input id="start-time" type="number" min="0" step="0.01" value="0" disabled>
+              <button id="set-start" class="small-button" type="button" disabled>Use playhead</button>
+            </div>
+          </div>
+          <div class="time-field">
+            <label for="end-time">End at</label>
+            <div class="field-with-button">
+              <input id="end-time" type="number" min="0" step="0.01" value="0" disabled>
+              <button id="set-end" class="small-button" type="button" disabled>Use playhead</button>
+            </div>
+          </div>
+
+          <p id="editor-status" class="editor-status" role="status" aria-live="polite">Choose a video file to begin.</p>
+          <button id="export-button" class="button button-dark export-button" type="button" disabled>Export trimmed clip <span aria-hidden="true">↗</span></button>
+          <a id="download-link" class="button button-lime download-button" hidden>Download your clip <span aria-hidden="true">↓</span></a>
+          <p class="format-note">Exports as WebM. Editing happens on your device; your video is not uploaded.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span>SKATE<span>SPOT</span></a><p>Make room. Make friends. Make a few attempts.</p><span class="footer-copy">© 2026 Skate Spot</span>
+  </footer>
+</body>
+</html>
