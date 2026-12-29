@@ -77,6 +77,11 @@ h1, h2, h3, p { margin-top: 0; }
 .feature-card h3 { margin: auto 0 8px; font-size: 29px; letter-spacing: -.06em; }
 .feature-card p { max-width: 265px; margin-bottom: 25px; font-size: 12px; line-height: 1.6; opacity: .75; }
 .card-link { font-size: 11px; font-weight: 700; }.card-link span { margin-left: 8px; }
+.video-section { padding: 82px 9vw; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(240px, .8fr); align-items: center; gap: 7vw; background: #e8e5d9; }
+.video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink); box-shadow: 14px 14px 0 var(--lime); }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-copy h2 { margin: 14px 0 16px; font-size: clamp(42px, 5vw, 65px); line-height: .92; letter-spacing: -.075em; }
+.video-copy > p:not(.eyebrow) { max-width: 330px; margin-bottom: 22px; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .quote-band { min-height: 270px; padding: 60px 10vw; display: flex; justify-content: center; align-items: center; gap: 30px; color: var(--paper); background: var(--ink); }
 .quote-mark { align-self: flex-start; color: var(--lime); font-size: 100px; line-height: .9; }
 .quote-band p { margin: 0; font-size: clamp(27px, 4vw, 48px); font-weight: 600; line-height: 1.14; letter-spacing: -.06em; }
@@ -125,6 +130,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero h1 { font-size: clamp(76px, 18vw, 120px); }.hero-art { min-height: 310px; margin-top: 10px; }.art-sun { width: min(70vw, 300px); }.board { transform: scale(.85) rotate(-20deg); }
   .section { padding: 70px 7vw; }.section-heading { display: block; }.section-intro { margin-top: 20px; }
   .feature-grid, .shop-grid { grid-template-columns: 1fr; }.feature-card { min-height: 240px; }.product-art { height: 240px; }
+  .video-section { padding: 64px 7vw; grid-template-columns: 1fr; gap: 38px; }.video-frame { box-shadow: 8px 8px 0 var(--lime); }
   .quote-band { min-height: 220px; padding: 45px 7vw; gap: 12px; }.quote-mark { font-size: 62px; }.quote-tag { display: none; }
   .site-footer { padding: 24px 7vw; flex-wrap: wrap; }.site-footer p { order: 3; width: 100%; }
   .page-hero { min-height: 390px; padding: 65px 7vw; }.page-hero h1 { font-size: clamp(55px, 13vw, 88px); }.page-stamp, .story-stamp { top: auto; right: 8vw; bottom: 25px; width: 95px; height: 95px; font-size: 9px; transform: rotate(12deg); }

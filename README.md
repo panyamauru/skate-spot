@@ -8,7 +8,7 @@ A four-page, responsive website for a skate shop and community:
 - `visit.html` — the Skate Spot story
 - `style.css` — shared styles
 
-Open `index.html` in a browser to preview the site. Before sharing it with customers, add the shop's real location, contact details, social links, and activity dates. The activities page currently uses general descriptions and does not accept bookings or sell products online.
+Open `index.html` in a browser to preview the site. The home page embeds a Skateboarding video from YouTube. Before sharing it with customers, add the shop's real location, contact details, social links, and activity dates. The activities page currently uses general descriptions and does not accept bookings or sell products online.
 
 ## Publish with GitHub Pages
 
